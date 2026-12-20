@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"E": "minecraft:ender_pearl",
+		"O": "minecraft:obsidian",
+		"I": "minecraft:iron_block"
+	},
+	"pattern": [
+		"OEO",
+		"EIE",
+		"OEO"
+	],
+	"result": {
+		"id": "anchor:anchor_block"
+	}
+}

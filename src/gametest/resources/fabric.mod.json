@@ -1,0 +1,14 @@
+{
+	"schemaVersion": 1,
+	"id": "anchor-gametest",
+	"version": "1.0.0",
+	"name": "Anchor GameTests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": ["com.venkat.anchor.test.AnchorGameTests"]
+	},
+	"depends": {
+		"anchor": "*",
+		"fabric-gametest-api-v1": "*"
+	}
+}

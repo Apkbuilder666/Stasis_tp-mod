@@ -1,0 +1,7 @@
+{
+	"variants": {
+		"": {
+			"model": "anchor:block/anchor_block"
+		}
+	}
+}

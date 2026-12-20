@@ -1,0 +1,15 @@
+{
+	"block.anchor.anchor_block": "Anchor Block",
+	"item.anchor.teleport_rod": "Teleport Rod",
+	"itemGroup.anchor": "Anchor",
+	"message.anchor.linked": "Linked to anchor in %s at %s, %s, %s",
+	"message.anchor.not_linked": "Not linked",
+	"message.anchor.unknown_dimension": "Linked dimension %s does not exist",
+	"message.anchor.missing": "Anchor missing",
+	"message.anchor.obstructed": "Anchor is obstructed: need two air blocks above it",
+	"message.anchor.failed": "Teleport failed",
+	"message.anchor.teleported": "Teleported to anchor",
+	"tooltip.anchor.not_linked": "Not linked",
+	"tooltip.anchor.linked_dimension": "Dimension: %s",
+	"tooltip.anchor.linked_pos": "Position: %s, %s, %s"
+}
