@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "equipment",
+	"ingredients": [
+		"minecraft:fishing_rod",
+		"minecraft:ender_pearl"
+	],
+	"result": {
+		"id": "anchor:teleport_rod"
+	}
+}

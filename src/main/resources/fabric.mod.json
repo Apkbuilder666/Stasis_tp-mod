@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "anchor",
+	"version": "${version}",
+	"name": "Anchor",
+	"description": "Link a Teleport Rod to an Anchor Block and teleport to it from anywhere, across dimensions.",
+	"authors": ["Venkat"],
+	"license": "MIT",
+	"icon": "assets/anchor/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.venkat.anchor.AnchorMod"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
